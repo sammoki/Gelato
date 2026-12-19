@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-ivory: #f3efe7;
+    --color-cream: #e8dfd0;
+    --color-espresso: #30251f;
+    --color-charcoal: #242321;
+    --color-taupe: #a99b89;
+
+    --font-fa: "Vazirmatn", system-ui, -apple-system, sans-serif;
+    --font-en-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-en-serif: "Cormorant Garamond", Georgia, serif;
+  }
+
+  html {
+    scroll-behavior: auto;
+    background-color: #f3efe7;
+    color: #242321;
+    font-family: var(--font-fa);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    margin: 0;
+  }
+}
+
+.font-fa {
+  font-family: var(--font-fa);
+}
+
+.font-en-sans {
+  font-family: var(--font-en-sans);
+  font-feature-settings: "tnum" on, "lnum" on;
+}
+
+.font-en-serif {
+  font-family: var(--font-en-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle organic studio paper grain overlay */
+.studio-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  opacity: 0.04;
+  pointer-events: none;
+}
+
+/* Editorial hairline divider */
+.hairline-dark {
+  border-color: rgba(48, 37, 31, 0.14);
+}
+
+.hairline-light {
+  border-color: rgba(243, 239, 231, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

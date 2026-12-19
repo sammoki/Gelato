@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Gelato — Private Label Presentation",
+  "description": "Cinematic scroll-driven presentation for bespoke 100g artisan private label gelato manufacturing and custom cafe packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
